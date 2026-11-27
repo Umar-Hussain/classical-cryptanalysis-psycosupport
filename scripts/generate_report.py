@@ -1,7 +1,6 @@
 """
-ReportLab PDF Generation Script for Information Security Assignment #1
-Builds a publication-grade, fully compliant academic report adhering to the
-FAST-NUCES grading rubric [CLO-2, CLO-3].
+ReportLab PDF Generation Script for the PsycoSupport cryptanalysis project
+Builds a publication-grade PDF report.
 """
 
 import os
