@@ -1,12 +1,8 @@
-# Information Security — Assignment 1: Classical Cryptanalysis of PsycoSupport
+# Classical Cryptanalysis of PsycoSupport
 
-**National University of Computer and Emerging Sciences (FAST-NUCES)**  
-**Course:** Information Security (CS3002) — Fall 2026  
-**Instructor:** Mr. Aadil Rehman  
-**Student:** Umar Hussain  
-**Roll Number:** 23i-0701  
-**Section:** D  
-**Lab Repository:** [maadilrehman/PsycoSupport](https://github.com/maadilrehman/PsycoSupport)
+Breaking a deliberately vulnerable educational chat service with frequency analysis and affine-cipher key recovery.
+
+**Target application:** [maadilrehman/PsycoSupport](https://github.com/maadilrehman/PsycoSupport)
 
 ---
 
@@ -16,7 +12,7 @@
 - [Cryptanalytic Architecture & Reverse-Engineering](#cryptanalytic-architecture--reverse-engineering)
   - [1. Deterministic Key Derivation](#1-deterministic-key-derivation)
   - [2. Directional Divergence & Nibble Armoring](#2-directional-divergence--nibble-armoring)
-- [Assignment Objectives & Results](#assignment-objectives--results)
+- [Objectives & Results](#objectives--results)
   - [Task 1: Ciphertext Collection & Evidence](#task-1-ciphertext-collection--evidence)
   - [Task 2: Al-Kindi Frequency Analysis](#task-2-al-kindi-frequency-analysis)
   - [Task 3: Affine Key Derivation](#task-3-affine-key-derivation)
@@ -30,7 +26,7 @@
 ---
 
 ## 📌 Executive Summary
-This repository contains the complete implementation, analysis engine, network packet evidence, and formal report for **Assignment #1: Classical Cryptanalysis of PsycoSupport**.
+This repository contains the complete implementation, analysis engine, network packet evidence, and written report for **Classical Cryptanalysis of PsycoSupport**.
 
 Through binary inspection, network traffic interception over loopback TCP sockets, classical frequency analysis (Al-Kindi's method), and modular linear congruence solvers, the underlying cryptographic system was fully broken and automated:
 - **Cipher Type:** Affine Substitution Cipher over $\mathbb{Z}_{26}$: $C \equiv (a \cdot P + b) \pmod{26}$.
@@ -45,9 +41,8 @@ Through binary inspection, network traffic interception over loopback TCP socket
 ## 📁 Repository Structure & Deliverables
 
 ```
-InfoSec-Assignment-1/
-├── report.pdf                           # Official submission report (6 pages, publication-grade)
-├── 23i0701_UmarHussain_InfoSec_Assign1.zip # Final submission ZIP for Google Classroom
+classical-cryptanalysis-psycosupport/
+├── report.pdf                           # Written report (6 pages)
 ├── ciphertexts.csv                      # Intercepted ciphertexts with metadata & recovered plaintexts
 ├── scripts/                             # Complete Python cryptanalysis & automation suite
 │   ├── affine_core.py                   # Number-theoretic operations, gcd, modinv, affine codecs
@@ -189,4 +184,4 @@ OK
 ## ⚖️ Ethics & Responsible Conduct
 1. **Scope:** All packet captures, cryptanalysis, and testing were strictly confined to local loopback test instances of the PsycoSupport educational application.
 2. **Synthetic Data:** No personal, private, or real-world user data was used. All messages are synthetic academic scenarios.
-3. **Authorization:** Analysis was performed under authorized laboratory conditions as part of FAST-NUCES CS3002 curriculum requirements.
+3. **Authorization:** Analysis was performed under authorized laboratory conditions against a deliberately vulnerable educational application.
