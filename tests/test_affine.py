@@ -53,7 +53,7 @@ class TestAffineCore(unittest.TestCase):
             self.assertEqual(gcd(a, 26), 1)
 
     def test_affine_roundtrip(self):
-        text = "HELLO FAST NUCES INFORMATION SECURITY STUDENTS"
+        text = "HELLO INFORMATION SECURITY STUDENTS"
         a, b = 7, 6
         cipher = affine_encrypt(text, a, b)
         decrypted = affine_decrypt(cipher, a, b)
@@ -62,7 +62,7 @@ class TestAffineCore(unittest.TestCase):
     def test_armor_roundtrip(self):
         samples = [
             "Umar Hussain",
-            "23i-0701",
+            "PSYCO-0701",
             "I feel anxious about my semester finals and midterms.",
             "gsk_throwaway_groq_api_token_abc123"
         ]
