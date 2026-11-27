@@ -2,7 +2,7 @@
 Ciphertext CSV Exporter
 Extracts all intercepted ciphertexts from JSON capture frames,
 pairs them with key parameters and decrypted plaintext, and exports
-the standardized 'ciphertexts.csv' deliverable.
+the standardized 'ciphertexts.csv' output.
 """
 
 import os

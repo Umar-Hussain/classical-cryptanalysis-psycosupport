@@ -45,8 +45,8 @@ class NumberedCanvas(canvas.Canvas):
         
         # Header (Pages > 1)
         if self._pageNumber > 1:
-            self.drawString(54, letter[1] - 36, "FAST-NUCES | Information Security (CS3002) — Assignment #1 Report")
-            self.drawRightString(letter[0] - 54, letter[1] - 36, "Umar Hussain (23i-0701)")
+            self.drawString(54, letter[1] - 36, "Classical Cryptanalysis of PsycoSupport — Report")
+            self.drawRightString(letter[0] - 54, letter[1] - 36, "Umar Hussain")
             self.setStrokeColor(colors.HexColor("#CBD5E0"))
             self.setLineWidth(0.5)
             self.line(54, letter[1] - 42, letter[0] - 54, letter[1] - 42)
@@ -168,19 +168,14 @@ def build_pdf(filename: str = "report.pdf"):
     # -------------------------------------------------------------
     # HEADER & COVER INFO
     # -------------------------------------------------------------
-    story.append(Paragraph("National University of Computer and Emerging Sciences", subtitle_style))
-    story.append(Paragraph("Assignment #1: Classical Cryptanalysis of PsycoSupport", title_style))
-    story.append(Paragraph("<b>Course:</b> Information Security (CS3002) &nbsp;|&nbsp; <b>Semester:</b> Fall 2026 &nbsp;|&nbsp; <b>Instructor:</b> Mr. Aadil Rehman", subtitle_style))
+    story.append(Paragraph("Classical Cryptanalysis of PsycoSupport", title_style))
     
     meta_box = [
         [
-            Paragraph("<b>Student Name:</b> Umar Hussain", meta_style),
-            Paragraph("<b>Roll Number:</b> 23i-0701", meta_style),
-            Paragraph("<b>Section:</b> D", meta_style),
-            Paragraph("<b>Marks:</b> 100 (+5 Bonus)", meta_style)
+            Paragraph("<b>Author:</b> Umar Hussain", meta_style),
         ]
     ]
-    t_meta = Table(meta_box, colWidths=[1.8*inch, 1.8*inch, 1.4*inch, 1.8*inch])
+    t_meta = Table(meta_box, colWidths=[6.8*inch])
     t_meta.setStyle(TableStyle([
         ('BACKGROUND', (0,0), (-1,-1), colors.HexColor("#EDF2F7")),
         ('BOX', (0,0), (-1,-1), 0.5, colors.HexColor("#CBD5E0")),
@@ -491,7 +486,7 @@ def build_pdf(filename: str = "report.pdf"):
     # -------------------------------------------------------------
     # SECTION 6: BONUS GLOBAL FORMULA & ALGORITHM
     # -------------------------------------------------------------
-    story.append(Paragraph("6. Bonus: Global Decryption Formula & Universal Algorithm (+5 Marks)", h1_style))
+    story.append(Paragraph("6. Bonus: Global Decryption Formula & Universal Algorithm", h1_style))
     b_text = (
         "<b>Analytical Global Formula:</b><br/>"
         "For any session with mood \\( m \\in \\{1, 2, \\dots, 10\\} \\), the encryption parameters are generated deterministically by:"
@@ -553,10 +548,10 @@ def build_pdf(filename: str = "report.pdf"):
     # -------------------------------------------------------------
     # SECTION 7: DELIVERABLES & CONCLUSION
     # -------------------------------------------------------------
-    story.append(Paragraph("7. Deliverables & Verification Checklist", h1_style))
+    story.append(Paragraph("7. Contents & Verification Checklist", h1_style))
     deliv_text = (
-        "All required deliverables specified in the assignment prompt have been generated and packaged:"
-        "<br/>✔ <b>report.pdf:</b> This formal academic report."
+        "The following artifacts are included in this repository:"
+        "<br/>✔ <b>report.pdf:</b> This written report."
         "<br/>✔ <b>ciphertexts.csv:</b> Formatted tabular CSV containing all intercepted ciphertexts, direction, mood, keys, and recovered plaintexts."
         "<br/>✔ <b>scripts/:</b> Complete suite (<code>affine_core.py</code>, <code>armor.py</code>, <code>psyco_service.py</code>, <code>traffic_capture.py</code>, "
         "<code>pcap_generator.py</code>, <code>frequency_analyzer.py</code>, <code>english_model.py</code>, <code>plot_frequencies.py</code>, <code>key_recovery.py</code>, "
